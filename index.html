@@ -1,1 +1,122 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Reino Interior — Área do leitor</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1d4a;color:#f3ecd9;font:17px/1.6 Georgia,serif;text-align:center;padding:24px}b{display:block;color:#e2b857;letter-spacing:.12em;margin-bottom:12px}p{max-width:30em;margin:0 auto}</style></head><body><div><b>REINO INTERIOR</b><p>Área do leitor. Para entrar, use o link pessoal que você recebeu por WhatsApp ou e-mail.</p></div></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Quem tem paciência, reina — Área do leitor</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e7;--card:#fffdf8;--ink:#1c1a17;--mute:#6b6556;--gold:#8c7339;--gold2:#c9a55a;--navy:#0b1d4a;--line:rgba(140,115,57,.3);--hd:#0b1d4a;--hdink:#f3ecd9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06122f;--card:#0c1d4a;--ink:#f1ead8;--mute:#aeb8d3;--gold:#e2b857;--line:rgba(226,184,87,.28);--hd:#091a45}}
+:root[data-theme="dark"]{--bg:#06122f;--card:#0c1d4a;--ink:#f1ead8;--mute:#aeb8d3;--gold:#e2b857;--line:rgba(226,184,87,.28);--hd:#091a45}
+*,*::before,*::after{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;padding-bottom:84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:10}
+.top{background:var(--hd);color:var(--hdink);padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.top b{font:600 1.15rem "Cormorant Garamond",Georgia,serif;letter-spacing:.1em;color:#e2b857}.top span{font-size:.85rem;opacity:.85}
+.proto{background:#e2b857;color:#1a1405;font-size:.82rem;padding:9px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.proto select{font:inherit;padding:3px 6px;border-radius:6px;border:1px solid #1a1405;background:#fff;color:#1a1405}
+main{max-width:720px;margin:0 auto;padding:20px 18px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15}
+.hero{display:flex;gap:16px;align-items:center;margin-bottom:18px}.hero img{width:92px;border-radius:5px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.hero h1{font-size:1.9rem;margin:0 0 4px}.hero p{margin:0;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:12px 0 4px}.bar i{display:block;height:100%;background:var(--gold2)}
+.small{font-size:.85rem;color:var(--mute)}
+h2.sec{font-size:1.35rem;margin:28px 0 8px;color:var(--gold)}
+.row{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:9px;text-decoration:none;color:inherit}
+.row .n{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold2);display:grid;place-items:center;font:600 .95rem "Cormorant Garamond",serif;color:var(--gold)}
+.row .t{flex:1;line-height:1.3}.row .s{font-size:.78rem;color:var(--mute);white-space:nowrap}
+.row.locked{opacity:.55}.row.done .n{background:var(--gold2);color:#1a1405}
+.cont{background:linear-gradient(150deg,var(--hd),#12307a);color:#f3ecd9;border-radius:14px;padding:16px;display:block;text-decoration:none;margin:14px 0}
+.cont small{color:#e2b857;display:block;margin-bottom:3px}.cont b{font:600 1.25rem "Cormorant Garamond",serif}
+.btn{display:inline-block;background:var(--gold2);color:#1a1405;font:600 .95rem Inter,sans-serif;border:0;border-radius:999px;padding:12px 20px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold);border:1.5px solid var(--gold2)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.reader{font-family:Georgia,"Iowan Old Style",serif;font-size:var(--fs,18px);line-height:1.7}
+.reader h1,.reader h2{font-size:1.7em;margin:.3em 0 .6em}.reader h3{font-size:1.05em;color:var(--gold);margin:1.5em 0 .4em}
+.reader p{margin:0 0 .9em}.reader p.kicker{color:var(--gold);font:600 .72em Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .3em}
+.reader h1.part{font-size:1.2em;color:var(--gold);margin:0 0 1.4em}
+.reader p.label{color:var(--gold);font:600 .68em Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:1.2em 0 .3em}
+.reader p.scene{border-left:3px solid var(--gold2);padding-left:.8em;font-size:.95em}.reader p.li{margin-left:1.2em;text-indent:-1.2em}
+.reader blockquote{margin:1em 0;padding-left:.9em;border-left:3px solid var(--gold2);font-style:italic}.reader blockquote p{margin:0}
+.reader .tw{overflow-x:auto;margin:1em 0}.reader table{border-collapse:collapse;font:.72em/1.35 Inter,sans-serif;min-width:480px}
+.reader th{text-align:left;border-bottom:2px solid var(--gold2);padding:6px}.reader td{border-bottom:1px solid var(--line);padding:6px;vertical-align:top}
+.reader .foto img{width:55%;max-width:240px;border-radius:8px;display:block;margin:0 auto 1em}
+.tools{display:flex;gap:8px;margin:0 0 14px;align-items:center;flex-wrap:wrap}.tools button{font:600 .85rem Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 11px;cursor:pointer}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin:26px 0 8px;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}label small{font-weight:400;color:var(--mute)}
+textarea,select.f{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px;min-height:44px}textarea{min-height:68px;resize:vertical}
+.entry h3{margin:0 0 2px;font-size:1.1rem}.entry p{margin:.35em 0;font-size:.92rem}.entry b{color:var(--gold)}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--hd);display:flex;justify-content:space-around;padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));z-index:9;border-top:1px solid rgba(226,184,87,.35)}
+.tabs a{flex:1;text-align:center;color:#c9d2ec;text-decoration:none;font-size:.78rem;padding:6px 2px}.tabs a.on{color:#e2b857;font-weight:600}.tabs svg{display:block;margin:0 auto 2px}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s}}
+</style></head><body>
+<header class="top"><b>REINO INTERIOR</b><span id="who"></span></header>
+<main id="app"></main>
+<nav class="tabs" id="tabs" aria-label="Seções"></nav>
+<script>
+const DATA=__DATA__;
+const COVER="__COVER__";
+const CFG={"id": "sheilinha-nx1ten5qxz", "nome": "Sheilinha", "start": "2026-12-18", "pdf": "Quem_Tem_Paciencia_Reina_Sheilinha.pdf", "epub": "Quem_Tem_Paciencia_Reina_Sheilinha.epub"};
+const NOME=CFG.nome;
+const mem={};
+function sget(k,d){try{const v=localStorage.getItem(CFG.id+':'+k);return v===null?d:JSON.parse(v)}catch(e){return k in mem?mem[k]:d}}
+function sset(k,v){mem[k]=v;try{localStorage.setItem(CFG.id+':'+k,JSON.stringify(v))}catch(e){}}
+let sim=Math.min(16,Math.max(1,Math.floor((Date.now()-new Date(CFG.start+'T00:00:00').getTime())/6048e5)+1)),toggleDel=null;
+const $=s=>document.querySelector(s),app=$('#app');
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const unlocked=s=>s.week<=sim;
+const read=()=>sget('lr_read',{});
+$('#who').textContent='Olá, '+NOME;
+const ICON={home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',book:'<path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6v14h6z"/>',diario:'<path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM9 8h6M9 12h6"/>',arq:'<path d="M12 3v12m0 0l-4-4m4 4l4-4M5 20h14"/>'};
+function tabs(cur){const T=[['inicio','Início','home'],['ler','Ler','book'],['diario','Diário','diario'],['arquivos','Arquivos','arq']];
+$('#tabs').innerHTML=T.map(([h,l,i])=>`<a href="#${h}" class="${cur===h?'on':''}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[i]}</svg>${l}</a>`).join('')}
+function row(s){const r=read()[s.id];const num=s.num?s.num:'•';
+ if(!unlocked(s))return `<div class="row locked"><div class="n">${num}</div><div class="t">${E(s.short)}</div><div class="s">Libera na semana ${s.week}</div></div>`;
+ return `<a class="row${r?' done':''}" href="#${s.id}"><div class="n">${r?'✓':num}</div><div class="t">${E(s.short)}</div><div class="s">${r?'Lido':'Abrir'}</div></a>`}
+function list(g){return DATA.filter(s=>s.group===g).map(row).join('')}
+function home(){tabs('inicio');const rd=read(),last=sget('lr_last',null);
+ const nxt=DATA.find(s=>s.id===last&&unlocked(s))||DATA.find(s=>unlocked(s)&&!rd[s.id])||DATA[0];
+ app.innerHTML=`<div class="hero"><img src="${COVER}" alt="Capa do livro"><div><h1>Quem tem paciência, reina</h1><p>Semana ${sim} de 16</p></div></div>
+ <div class="bar"><i style="width:${sim/16*100}%"></i></div><p class="small">Um capítulo novo é liberado a cada semana, para você ir no seu ritmo.</p>
+ <a class="cont" href="#${nxt.id}"><small>${last?'Continuar de onde parou':'Comece por aqui'}</small><b>${E(nxt.short)}</b></a>
+ <h2 class="sec">Para começar</h2>${list('inicio')}<h2 class="sec">A jornada de 16 semanas</h2>${list('jornada')}<h2 class="sec">Fechamento e apêndices</h2>${list('final')}`}
+function reader(s){tabs('ler');const rd=read(),i=DATA.indexOf(s);
+ const prev=DATA.slice(0,i).reverse().find(unlocked),next=DATA.slice(i+1).find(unlocked);
+ sset('lr_last',s.id);
+ app.innerHTML=`<div class="tools"><a class="btn ghost" href="#inicio">← Voltar</a><button id="fm">A−</button><button id="fp">A+</button><button id="th">Tema</button></div>
+ <article class="reader" id="rd">${s.html}</article>
+ <div class="card" style="margin-top:22px"><button class="btn" id="mk">${rd[s.id]?'Lido ✓ (desmarcar)':'Marcar como lido'}</button> <a class="btn ghost" href="#diario" id="tod">Registrar no Diário</a></div>
+ <div class="nav2">${prev?`<a class="btn ghost" href="#${prev.id}">← Anterior</a>`:'<span></span>'}${next?`<a class="btn" href="#${next.id}">Próximo →</a>`:''}</div>`;
+ const fs=()=>$('#rd').style.setProperty('--fs',sget('lr_fs',18)+'px');fs();
+ $('#fm').onclick=()=>{sset('lr_fs',Math.max(14,sget('lr_fs',18)-1));fs()};$('#fp').onclick=()=>{sset('lr_fs',Math.min(28,sget('lr_fs',18)+1));fs()};
+ $('#th').onclick=()=>{const d=document.documentElement,c=d.dataset.theme;d.dataset.theme=c==='dark'?'light':'dark'};
+ $('#mk').onclick=()=>{const r=read();if(r[s.id])delete r[s.id];else r[s.id]=1;sset('lr_read',r);reader(s)};
+ $('#tod').onclick=()=>{mem.cap=s.id}}
+function diario(){tabs('diario');const en=sget('lr_diario',[]);const caps=DATA.filter(s=>s.num&&unlocked(s));
+ app.innerHTML=`<h1>Meu Diário da Paciência</h1><p class="small">Fica salvo só neste aparelho. Ninguém mais vê o que você escreve aqui.</p>
+ <div class="card"><label>Capítulo <small>(opcional)</small></label><select class="f" id="dc"><option value="">Sem capítulo</option>${caps.map(c=>`<option value="${c.id}"${mem.cap===c.id?' selected':''}>${E(c.short)}</option>`).join('')}</select>
+ <label>Situação <small>o que aconteceu?</small></label><textarea id="d1"></textarea>
+ <label>Gatilho <small>o que disparou a impaciência?</small></label><textarea id="d2"></textarea>
+ <label>Reação <small>o que senti, pensei e fiz?</small></label><textarea id="d3"></textarea>
+ <label>Resposta paciente <small>o que eu poderia ter feito?</small></label><textarea id="d4"></textarea>
+ <label>Aprendizado <small>o que levo daqui?</small></label><textarea id="d5"></textarea>
+ <label>Gratidão <small>três motivos de hoje</small></label><textarea id="d6"></textarea>
+ <p><button class="btn" id="sv">Salvar registro</button></p><p class="small" id="msg"></p></div>
+ <h2 class="sec">Registros (${en.length})</h2>${en.length?'':'<p class="small">Nenhum registro ainda.</p>'}
+ ${en.map(e=>`<div class="card entry"><h3>${E(e.d)}${e.cap?' · '+E((DATA.find(x=>x.id===e.cap)||{}).short||''):''}</h3>${[['Situação',e.f[0]],['Gatilho',e.f[1]],['Reação',e.f[2]],['Resposta paciente',e.f[3]],['Aprendizado',e.f[4]],['Gratidão',e.f[5]]].filter(x=>x[1]).map(x=>`<p><b>${x[0]}:</b> ${E(x[1])}</p>`).join('')}
+ <button class="btn ghost" data-del="${e.id}">${toggleDel===e.id?'Confirmar exclusão':'Apagar'}</button></div>`).join('')}
+ ${en.length?'<p><button class="btn ghost" id="cp">Copiar meu diário</button></p><textarea id="cpx" hidden readonly></textarea>':''}`;
+ $('#sv').onclick=()=>{const f=[1,2,3,4,5,6].map(i=>$('#d'+i).value.trim());if(!f.some(Boolean)){$('#msg').textContent='Escreva pelo menos um campo para salvar.';return}
+  en.unshift({id:Date.now(),d:new Date().toLocaleDateString('pt-BR'),cap:$('#dc').value,f});sset('lr_diario',en);mem.cap='';diario()};
+ app.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const id=+b.dataset.del;if(toggleDel===id){sset('lr_diario',en.filter(x=>x.id!==id));toggleDel=null}else toggleDel=id;diario()});
+ const cp=$('#cp');if(cp)cp.onclick=async()=>{const t=en.map(e=>`${e.d}\n`+['Situação','Gatilho','Reação','Resposta paciente','Aprendizado','Gratidão'].map((n,i)=>e.f[i]?`${n}: ${e.f[i]}`:'').filter(Boolean).join('\n')).join('\n\n');
+  try{await navigator.clipboard.writeText(t);cp.textContent='Copiado ✓'}catch(x){const a=$('#cpx');a.value=t;a.hidden=false;a.rows=8;a.select();cp.textContent='Selecione e copie o texto abaixo'}}}
+function arquivos(){tabs('arquivos');app.innerHTML=`<h1>Meus arquivos</h1><p class="small">Além de ler aqui, você leva o livro com você, com o seu nome na dedicatória.</p>
+ <div class="card"><h3>Livro em PDF</h3><p class="small">Ideal para ler no computador ou imprimir.</p><a class="btn" href="${CFG.pdf}" download>Baixar PDF</a></div>
+ <div class="card"><h3>Livro em EPUB</h3><p class="small">Para o app Livros (iPhone) ou Google Play Books (Android).</p><a class="btn" href="${CFG.epub}" download>Baixar EPUB</a></div>`}
+function route(){const h=location.hash.slice(1);window.scrollTo(0,0);
+ if(h==='diario')return diario();if(h==='arquivos')return arquivos();
+ if(h==='ler'){tabs('ler');app.innerHTML='<h1>Ler</h1>'+list('inicio')+list('jornada')+list('final');return}
+ const s=DATA.find(x=>x.id===h);if(s&&unlocked(s))return reader(s);home()}
+addEventListener('hashchange',route);route();
+</script></body></html>
