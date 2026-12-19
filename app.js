@@ -18,7 +18,7 @@ function friendly(e){const m=String((e&&e.message)||e||'').toLowerCase();
  if(m.includes('rate limit')||m.includes('too many'))return 'Muitas tentativas. Aguarde alguns minutos e tente de novo.';
  if(m.includes('not confirmed'))return 'Confirme seu e-mail pelo link que enviamos e depois entre.';
  if(m.includes('nao_autorizado'))return 'Sem permissão para esta ação.';
- return 'Não foi possível concluir. Tente novamente.'}
+ const d=String((e&&e.message)||e||'').slice(0,140);return 'Não foi possível concluir. Tente novamente.'+(d?' (detalhe: '+d+')':'')}
 const weekOf=d=>{if(!d)return 1;const t=new Date(d+'T00:00:00').getTime();return Math.min(16,Math.max(1,Math.floor((Date.now()-t)/6048e5)+1))};
 const week=()=>S.isG?16:weekOf(S.me&&S.me.start_date);
 const unlocked=s=>s.semana<=week();
